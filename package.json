@@ -1,15 +1,17 @@
 {
-  "name": "nodejs",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "name": "bot-whatsapp-freefire",
+  "version": "1.0.1",
+  "main": "server.js",
+  "license": "MIT",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node server.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
   "dependencies": {
-    "@types/node": "^22.13.11"
+    "@whiskeysockets/baileys": "^6.7.18",
+    "express": "^4.21.2",
+    "moment-timezone": "^0.6.0",
+    "node-cron": "^4.2.1",
+    "pino": "^9.0.0",
+    "qrcode-terminal": "^0.12.0"
   }
 }

@@ -1,0 +1,37 @@
+{
+  "reglas": "*Leer las siguientes reglas*\n\n• Hacer mínimo 150 placas los 3 días de guerra de clanes.\n\n• Tres días de inactividad sin excusa válida será expulsado.\n\n• Tres semanas para ponerse las iniciales ( |∆ㅤ Nombrx.Xit).\n\n• Respetar a los miembros del clan, integrantes, líderes y decanos.\n\n• Participar en las dinámicas del clan.\n\n• Personal sin honor a fin de semana tendrá suspensión.\n\n⚠️ *Cualquier duda o pregunta, escribirle a líderes o decanos* ⚠️",
+  "comandos": {
+    "hola": "👋 Hola, soy el bot del grupo."
+  },
+  "alarmas": [],
+  "rangos": {
+    "lider": [
+      {
+        "numero": "573001510450",
+        "nombre": "Cesar",
+        "mentionId": "573001510450@s.whatsapp.net"
+      }
+    ],
+    "decanos": [
+      {
+        "numero": "573008887978",
+        "nombre": "Reiner",
+        "mentionId": "573008887978@s.whatsapp.net"
+      },
+      {
+        "numero": "593983673890",
+        "nombre": "Jordy",
+        "mentionId": "593983673890@s.whatsapp.net"
+      }
+    ],
+    "miembros": [],
+    "liderinterno": [
+      {
+        "numero": "573245472762",
+        "nombre": "Anthony",
+        "mentionId": "573245472762@s.whatsapp.net"
+      }
+    ]
+  },
+  "timezone": "America/Mexico_City"
+}
